@@ -136,7 +136,7 @@ text-decoration: none;
     display: flex;
     align-items: center;
 
-    position: static;
+   
 }
 
 
@@ -447,36 +447,6 @@ background:#ffd21f;
 }
 
 
-/* =========================
-   MEN / WOMEN SWITCH
-========================= */
-
-.women-content {
-    display: none;
-}
-
-
-/* MEN selected */
-
-#men:checked ~ .category-scroll .men-content {
-    display: flex;
-}
-
-#men:checked ~ .category-scroll .women-content {
-    display: none;
-}
-
-
-/* WOMEN selected */
-
-#women:checked ~ .category-scroll .women-content {
-    display: flex;
-}
-
-#women:checked ~ .category-scroll .men-content {
-    display: none;
-}
-
 
 /* =========================
    HERO SLIDER
@@ -763,6 +733,61 @@ background:#ffd21f;
     min-width: 0;
 }
 
+
+
+
+.add-cart-btn {
+    width: 55%;
+    padding: 15px;
+    margin-top: 10px;
+    background-color: black;
+    color: gold;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0px 0px 15px goldenrod;
+    transition: 0.6s ease;
+}
+.add-cart-btn i{
+    padding-right: 5px;
+    font-size: 18px;
+}
+.buy-btn{
+width: 35%;
+padding: 13px;
+font-size: 16px;
+background: transparent;
+border-radius: 10px;
+border: 2px solid black;
+transition: 0.6s ease;
+margin-left: 10px;
+
+}
+
+
+.add-cart-btn:active,
+.buy-btn:active {
+   transform: scale(0.9);
+}
+
+
+
+/* ==============add to cart pop up================== */
+
+#cart-toast {
+    position: fixed;
+    top: 100px;
+    right: 20px;
+    background: #222;
+    color: white;
+    padding: 16px 25px;
+    border-radius: 8px;
+    display: none;
+    align-items: center;
+    gap: 10px;
+    z-index: 9999;
+}
 
 /* =========================
    IMAGE
