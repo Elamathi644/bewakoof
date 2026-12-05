@@ -738,7 +738,7 @@ background:#ffd21f;
 
 .add-cart-btn {
     width: 55%;
-    padding: 15px;
+    padding: 5%;
     margin-top: 10px;
     background-color: black;
     color: gold;
@@ -750,12 +750,12 @@ background:#ffd21f;
     transition: 0.6s ease;
 }
 .add-cart-btn i{
-    padding-right: 5px;
+    padding-right: 5%;
     font-size: 18px;
 }
 .buy-btn{
 width: 35%;
-padding: 13px;
+padding: 10%;
 font-size: 16px;
 background: transparent;
 border-radius: 10px;

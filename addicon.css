@@ -209,19 +209,142 @@ body {
 }
 /* RESPONSIVE */
 
-@media (max-width: 600px) {
-    #cart-items .product-card {
-        gap: 12px;
-        padding: 12px;
+
+@media (max-width: 1024px) {
+
+    .cart-header {
+        padding: 0 5%;
+    }
+
+    .cart-container {
+        width: 95%;
+    }
+
+    .header-menu {
+        gap: 15px;
+    }
+
+    .header-right {
+        gap: 15px;
+    }
+
+    .search-box {
+        width: 200px;
     }
 
     #cart-items .product-img {
-        width: 110px;
-        height: 145px;
+        width: 130px;
+        height: 170px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .cart-header {
+        height: auto;
+        padding: 15px 4%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header-logo img {
+        width: 120px;
+    }
+
+    .header-menu {
+        display: none;
+    }
+
+    .header-right {
+        gap: 15px;
+    }
+
+    .search-box {
+        width: 180px;
+        height: 38px;
+    }
+
+    .cart-container {
+        width: 94%;
+    }
+
+    .cart-title {
+        font-size: 19px;
+        margin-bottom: 20px;
+    }
+
+    #cart-items .product-card {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    #cart-items .product-img {
+        width: 115px;
+        height: 150px;
     }
 
     #cart-items .product-info h3 {
+        font-size: 16px;
+    }
+
+    .saving-banner {
         font-size: 15px;
+        gap: 10px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .cart-header {
+        padding: 12px 4%;
+    }
+
+    .header-logo img {
+        width: 100px;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    .header-right i {
+        font-size: 18px;
+    }
+
+    .search-box {
+        width: 130px;
+        height: 35px;
+        padding: 0 8px;
+        gap: 5px;
+    }
+
+    .search-box input {
+        font-size: 12px;
+    }
+
+    .cart-title {
+        font-size: 17px;
+    }
+
+    #cart-items .product-card {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    #cart-items .product-img {
+        width: 95px;
+        height: 125px;
+    }
+
+    #cart-items .product-info {
+        gap: 8px;
+    }
+
+    #cart-items .product-info h3 {
+        font-size: 14px;
     }
 
     #cart-items .product-name {
@@ -229,6 +352,19 @@ body {
     }
 
     #cart-items .product-price h3 {
-        font-size: 17px;
+        font-size: 16px;
     }
+
+    .remove-btn {
+        padding: 6px 12px;
+        font-size: 11px;
+    }
+
+    .saving-banner {
+        height: auto;
+        padding: 12px;
+        font-size: 13px;
+        gap: 8px;
+    }
+
 }
